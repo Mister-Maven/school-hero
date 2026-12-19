@@ -1,0 +1,14 @@
+{
+  "name": "School Hero",
+  "short_name": "School Hero",
+  "description": "First aid, the 1122 call and student medical info in every teacher's pocket. Concept demo.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    { "src": "icons/app-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/app-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

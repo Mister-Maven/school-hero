@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="description" content="School Hero: first aid, the 1122 call and student medical info in every teacher's pocket. Concept demo.">
+<title>School Hero</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/app-64.png">
+<link rel="apple-touch-icon" href="icons/app-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="School Hero">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&family=Arimo:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app" class="app">
+  <div class="statusbar" aria-hidden="true">
+    <span class="sb-time" id="sbTime">9:41</span>
+    <span class="sb-icons">
+      <svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+      <svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.3-1.4A10.4 10.4 0 0 0 8 .3 10.4 10.4 0 0 0 .7 3.2L2 4.6a8.5 8.5 0 0 1 6-2.4Zm0 3.7c1.3 0 2.5.5 3.4 1.3l1.4-1.4A6.8 6.8 0 0 0 8 4a6.8 6.8 0 0 0-4.8 1.8l1.4 1.4c.9-.8 2.1-1.3 3.4-1.3Zm0 3.6c-.5 0-1 .2-1.3.5L8 11.4l1.3-1.4c-.3-.3-.8-.5-1.3-.5Z"/></svg>
+      <svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".45"/><rect x="2" y="2" width="17" height="8" rx="1.8"/><rect x="23.6" y="4" width="1.8" height="4" rx=".9" opacity=".45"/></svg>
+    </span>
+  </div>
+  <main id="view" class="view"></main>
+  <nav id="tabbar" class="tabbar" aria-label="Main">
+    <a href="#/" data-tab="home" aria-label="Home"><i class="ic ic-home"></i></a>
+    <a href="#/guides" data-tab="guides" aria-label="Guides"><i class="ic ic-guides"></i></a>
+    <a href="#/incidents" data-tab="incidents" aria-label="Incidents and alerts"><i class="ic ic-bell"></i><b class="dot" id="bellDot" hidden></b></a>
+    <a href="#/class" data-tab="class" aria-label="My class"><i class="ic ic-user"></i></a>
+  </nav>
+  <div id="sheet" class="sheet" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

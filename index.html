@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>School Hero</title>
+<meta name="description" content="School Hero: an emergency-response app that puts first aid, the 1122 call and student medical info in every teacher's pocket. Preview the screens or try the live demo.">
+<meta property="og:title" content="School Hero: app demo">
+<meta property="og:description" content="First aid, the 1122 call and student medical info in every teacher's pocket. Try the live demo.">
+<meta property="og:image" content="stills/01-home.webp">
+<meta name="theme-color" content="#1B1F3B">
+<link rel="icon" href="app/icons/app-64.png">
+<link rel="apple-touch-icon" href="app/icons/app-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&family=Arimo:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="blob b1" aria-hidden="true"></div>
+<div class="blob b2" aria-hidden="true"></div>
+
+<main class="wrap">
+  <section class="intro">
+    <span class="kicker">ILAP IDEA PITCH</span>
+    <h1>School <span>Hero</span></h1>
+    <p class="lead">An emergency-response app that puts first aid, the 1122 call and student medical info in every teacher's pocket.</p>
+    <div class="ccc" aria-label="Check, Call, Care"><span class="c1">Check</span><span class="c2">Call</span><span class="c3">Care</span></div>
+
+    <div class="modes" role="tablist" aria-label="View">
+      <button class="mode" id="tabPreview" role="tab" aria-selected="true" aria-controls="stage" data-mode="preview">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 18.5h4"/></svg>Preview
+      </button>
+      <button class="mode" id="tabDemo" role="tab" aria-selected="false" aria-controls="stage" data-mode="demo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Demo app
+      </button>
+    </div>
+    <p class="hint" id="hint">Swipe or use the arrows to see each screen.</p>
+
+    <div class="qr" id="qrBox" hidden>
+      <div id="qr" class="qr-code" aria-hidden="true"></div>
+      <p><b>Try it on your phone</b><br>Scan to open this page, then tap Demo app.</p>
+    </div>
+    <p class="fine">Concept demo. No real alerts, messages or calls are sent. In an emergency, always call 1122.</p>
+  </section>
+
+  <section class="stage" id="stage" aria-live="polite">
+    <div class="phone-box" id="phoneBox">
+      <button class="arrow prev" id="prev" aria-label="Previous screen"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="phone" id="phone">
+        <div class="screen" id="screen">
+          <div class="track" id="track"></div>
+          <iframe id="demoFrame" title="School Hero live demo" hidden></iframe>
+        </div>
+        <div class="notch" aria-hidden="true"></div>
+      </div>
+      <button class="arrow next" id="next" aria-label="Next screen"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="caption" id="caption">
+      <div class="dots" id="dots" role="tablist" aria-label="Screens"></div>
+      <h2 id="capTitle"></h2>
+      <p id="capText"></p>
+    </div>
+    <div class="demo-note" id="demoNote" hidden>
+      <span>Start here: <b>hold SOS for 2 seconds.</b></span>
+      <a href="app/" target="_blank" rel="noopener">Open the app on its own &#8599;</a>
+    </div>
+    <p class="stage-fine">Concept demo. No real alerts, messages or calls are sent. In an emergency, always call 1122.</p>
+  </section>
+</main>
+
+<!-- full-screen demo on phones -->
+<div class="fs" id="fs" hidden>
+  <div class="fs-bar"><span><b>School Hero</b> &middot; demo</span><button id="fsClose">Exit demo</button></div>
+  <iframe id="fsFrame" title="School Hero live demo"></iframe>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+<script src="site.js" defer></script>
+</body>
+</html>
